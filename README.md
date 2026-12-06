@@ -1,17 +1,19 @@
 # Shivneri Tours & Travels - Billing App (React Native / Expo SDK 58 + SQLite)
 
-Offline-first Android billing application with on-device SQLite storage (`expo-sqlite`) and exact A4 invoice PDF layout matching your printed bill format.
+Offline-first Android billing application with on-device SQLite storage (`expo-sqlite`), exact A4 printed invoice layout, PDF export/WhatsApp/Email sharing, and custom app icons.
 
-## Commands to Run Locally
+## Commands to Run Locally & Build APK
 
-```bash
+```cmd
 # 1. Install dependencies
-npm install --legacy-peer-deps
+npm install
 
-# 2. Start Expo dev server (scan QR code with Expo Go on Android)
+# 2. Run locally with Expo Go
 npx expo start -c
 
-# 3. Build a standalone Android APK (via EAS Build)
-npm install -g eas-cli
+# 3. Build standalone Android APK via EAS
+git init
+git add .
+git commit -m "Shivneri Billing v1.0 with app icons"
 eas build -p android --profile preview
 ```
